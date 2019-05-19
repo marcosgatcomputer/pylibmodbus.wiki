@@ -17,3 +17,9 @@ After the delay was added the tests run OK, see for instance:
 See also log file:
 
 [unit-tests-client.c log](https://github.com/marcosgatcomputer/pylibmodbus/blob/master/rpi_chip_tests/client_log_chip.txt)
+
+
+### Notes:
+-For Pocket CHIP, the original libmodbus library was not able to open the correct files on /sys/class/gpio due to the size of the pin number (1015, 1016, etc, instead of 17 for Rpi). The library with the bug solved is in `libmodbus_CHIP`. Compile and install from there. This fix might work for other hardware with similar GPIO pin numbers.
+
+-The modified client and server files are in `libmodbus_client_server_tests`
