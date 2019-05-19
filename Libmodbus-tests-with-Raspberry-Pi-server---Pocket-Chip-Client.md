@@ -20,6 +20,6 @@ See also log file:
 
 
 ### Notes:
--For Pocket CHIP, the original libmodbus library was not able to open the correct files on /sys/class/gpio due to the size of the pin number (1015, 1016, etc, instead of 17 for Rpi). The library with the bug solved is in `libmodbus_CHIP`. Compile and install from there. This fix might work for other hardware with similar GPIO pin numbers.
+-For Pocket CHIP, the original libmodbus library was not able to open the correct files on /sys/class/gpio due to the size of the pin number (1015, 1016, etc, instead of 17 for Rpi). The library with the bug solved is in the `libmodbus_CHIP` folder. Compile and install from there. This fix might work for other hardware with similar GPIO pin numbers.
 
--The modified client and server files are in `libmodbus_client_server_tests`
+-The modified client and server files are in the `libmodbus_client_server_tests` folder.
